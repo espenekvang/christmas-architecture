@@ -22,3 +22,5 @@ I src-mappen vil du finne:
 
 - Åpne en terminal der .NET CLI er tilgjengelig
 - Navigèr til `src\Web` og skriv `dotnet run` etterfulgt av enter:
+
+- test
